@@ -2879,7 +2879,7 @@ E_{\mathrm{prime}}(x - 2 \cdot y, y) & \text{otherwise}
 \subsection{Dataset generation}
 In order to generate the dataset we need the cache $\mathbf{c}$, which is an array of bytes. It depends on the cache size  $c_{\mathrm{size}}$ and the seed hash $\mathbf{s} \in \mathbb{B}_{32}$.
 \subsubsection{Seed hash}
-The seed hash is different for every epoch. For the first epoch it is the Keccak-256 hash of a series of 32 bytes of zeros. For every other epoch it is always the Keccak-256 hash of the previous seed hash:
+The seed hash is different for every epoch. For the first epoch it is a series of 32 bytes of zeros. For every other epoch it is always the Keccak-256 hash of the previous seed hash:
 \begin{equation}
  \mathbf{s} = C_{\mathrm{seedhash}}(H_{\mathrm{i}})
 \end{equation}
