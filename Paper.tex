@@ -1021,6 +1021,7 @@ If such an exception does not occur, then the remaining gas is refunded to the o
 \begin{align}
 \quad g' \equiv & \begin{cases}
 0 & \text{if} \quad F \\
+g^{**} & \text{if} \quad \boldsymbol{\sigma}^{**} = \varnothing \\
 g^{**} - c & \text{otherwise} \\
 \end{cases} \\
 \quad \boldsymbol{\sigma}' \equiv & \begin{cases}
@@ -1041,9 +1042,7 @@ A^{**} & \text{otherwise} \\
 \nonumber \text{where} \\
 F \equiv  & \big( \boldsymbol{\sigma}[a] \neq \varnothing \ \wedge\ \big(\boldsymbol{\sigma}[a]_c \neq \texttt{\small KEC}\big(()\big) \vee \boldsymbol{\sigma}[a]_n \neq 0 \big) \big) \quad \vee \\
 \nonumber &(\boldsymbol{\sigma}^{**} = \varnothing \ \wedge\ \mathbf{o} = \varnothing) \quad \vee \\
-\nonumber &g^{**} < c \quad \vee \\
-\nonumber &\lVert \mathbf{o} \rVert > 24576 \quad \vee \\
-\nonumber &\mathbf{o}[0] = \texttt{0xef}
+\nonumber &\big( \boldsymbol{\sigma}^{**} \neq \varnothing \ \wedge\ ( g^{**} < c \ \vee\ \lVert \mathbf{o} \rVert > 24576 \ \vee\ \mathbf{o}[0] = \texttt{0xef} ) \big)
 \end{align}
 \hypertarget{contract_creation_result}{}
 
