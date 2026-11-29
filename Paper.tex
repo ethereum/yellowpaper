@@ -2974,7 +2974,7 @@ The seed hash being:
 \end{equation}
 $E_{\mathrm{revert}}(\mathbf{n})$ returns the reverted bytes sequence of the nonce $\mathbf{n}$:
 \begin{equation}
- E_{\mathrm{revert}}(\mathbf{n})[i] = \mathbf{n}[\lVert \mathbf{n} \rVert -i]
+ E_{\mathrm{revert}}(\mathbf{n})[i] = \mathbf{n}[\lVert \mathbf{n} \rVert - 1 - i]
 \end{equation}
 We note that the ``$+$''-operator between two byte sequences results in the concatenation of both sequences.
 
